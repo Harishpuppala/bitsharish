@@ -16,47 +16,69 @@ The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focu
 
 ## Featured Research
 
-::::{grid} 2 2 3 3
+## Featured Research
+
+::::{grid} 1 2 2 3
 :gutter: 2
 
-:::{card} Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
-:link: https://link.springer.com/article/10.1007/s43621-025-01250-5
+:::{grid-item-card}
+Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
+^^^
+[Read paper](https://link.springer.com/article/10.1007/s43621-025-01250-5)
 :::
 
-:::{card} Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
-:link: https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622
+:::{grid-item-card}
+Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622)
 :::
 
-:::{card} Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants
-:link: https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589
+:::{grid-item-card}
+Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589)
 :::
 
-:::{card} Workplace Energy Conservation Index (WECI)
-:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055
+:::{grid-item-card}
+Workplace Energy Conservation Index (WECI)
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055)
 :::
 
-:::{card} New Technology Adoption in Rural Areas of Emerging Economies
-:link: https://www.sciencedirect.com/science/article/pii/S0040162523005176
+:::{grid-item-card}
+New Technology Adoption in Rural Areas of Emerging Economies
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/pii/S0040162523005176)
 :::
 
-:::{card} GIS-MCDM Framework for Earth-Air Heat Exchanger
-:link: https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862
+:::{grid-item-card}
+GIS-MCDM Framework for Earth-Air Heat Exchanger
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862)
 :::
 
-:::{card} Barriers to Adoption of UAVs for Precision Agriculture
-:link: https://www.sciencedirect.com/science/article/pii/S0160791X23001409
+:::{grid-item-card}
+Barriers to Adoption of UAVs for Precision Agriculture
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/pii/S0160791X23001409)
 :::
 
-:::{card} Urban Scan: Assessing Urban Landscapes without Street-View Data
-:link: https://www.sciencedirect.com/science/article/pii/S2215016123001553
+:::{grid-item-card}
+Urban Scan: Assessing Urban Landscapes without Street-View Data
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/pii/S2215016123001553)
 :::
 
-:::{card} Two-Stage GIS-MCDM Algorithm for Wind Farm Siting
-:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972
+:::{grid-item-card}
+Two-Stage GIS-MCDM Algorithm for Wind Farm Siting
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972)
 :::
 
-:::{card} Framework for Floatovoltaic Deployment in Hydropower Reservoirs
-:link: https://www.sciencedirect.com/science/article/pii/S2666202722000921
+:::{grid-item-card}
+Framework for Floatovoltaic Deployment in Hydropower Reservoirs
+^^^
+[Read paper](https://www.sciencedirect.com/science/article/pii/S2666202722000921)
 :::
 
 ::::
