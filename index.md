@@ -20,12 +20,6 @@ The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focu
 :gutter: 2
 
 :::{card}
-Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
-
-:link: https://link.springer.com/article/10.1007/s43621-025-01250-5
-:::
-
-:::{card}
 Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
 
 :link: https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622
@@ -35,12 +29,6 @@ Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
 Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants
 
 :link: https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589
-:::
-
-:::{card}
-Workplace Energy Conservation Index (WECI)
-
-:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055
 :::
 
 :::{card}
