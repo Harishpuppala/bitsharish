@@ -1,0 +1,36 @@
+
+version: 1
+project:
+  title: GEOSPADE
+  description: Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group
+  copyright: '2026'
+
+  toc:
+    - file: index.md
+      title: Home
+    - file: pages/about.md
+      title: About
+    - file: pages/research.md
+      title: Research
+    - file: pages/projects.md
+      title: Projects
+    - file: pages/teaching.md
+      title: Teaching
+    - file: pages/talks.md
+      title: Talks
+    - file: pages/awards.md
+      title: Awards
+    - file: pages/services.md
+      title: Services
+    - file: pages/team.md
+      title: Team
+    - file: pages/news.md
+      title: News
+    - file: pages/contact.md
+      title: Contact
+
+site:
+  options:
+    style: custom.css
+    folders: true
+  template: book-theme
