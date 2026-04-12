@@ -16,69 +16,67 @@ The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focu
 
 ## Featured Research
 
-## Featured Research
-
-::::{grid} 1 2 2 3
+::::{grid} 2 2 3 3
 :gutter: 2
 
-:::{grid-item-card}
+:::{card}
 Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
-^^^
-[Read paper](https://link.springer.com/article/10.1007/s43621-025-01250-5)
+
+:link: https://link.springer.com/article/10.1007/s43621-025-01250-5
 :::
 
-:::{grid-item-card}
+:::{card}
 Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622)
+
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622
 :::
 
-:::{grid-item-card}
+:::{card}
 Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589)
+
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589
 :::
 
-:::{grid-item-card}
+:::{card}
 Workplace Energy Conservation Index (WECI)
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055)
+
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055
 :::
 
-:::{grid-item-card}
+:::{card}
 New Technology Adoption in Rural Areas of Emerging Economies
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/pii/S0040162523005176)
+
+:link: https://www.sciencedirect.com/science/article/pii/S0040162523005176
 :::
 
-:::{grid-item-card}
+:::{card}
 GIS-MCDM Framework for Earth-Air Heat Exchanger
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862)
+
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862
 :::
 
-:::{grid-item-card}
+:::{card}
 Barriers to Adoption of UAVs for Precision Agriculture
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/pii/S0160791X23001409)
+
+:link: https://www.sciencedirect.com/science/article/pii/S0160791X23001409
 :::
 
-:::{grid-item-card}
+:::{card}
 Urban Scan: Assessing Urban Landscapes without Street-View Data
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/pii/S2215016123001553)
+
+:link: https://www.sciencedirect.com/science/article/pii/S2215016123001553
 :::
 
-:::{grid-item-card}
+:::{card}
 Two-Stage GIS-MCDM Algorithm for Wind Farm Siting
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972)
+
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972
 :::
 
-:::{grid-item-card}
+:::{card}
 Framework for Floatovoltaic Deployment in Hydropower Reservoirs
-^^^
-[Read paper](https://www.sciencedirect.com/science/article/pii/S2666202722000921)
+
+:link: https://www.sciencedirect.com/science/article/pii/S2666202722000921
 :::
 
 ::::
