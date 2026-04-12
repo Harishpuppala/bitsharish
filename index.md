@@ -1,7 +1,7 @@
-
 # Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group
 
 ## Harish Puppala, PhD (Principal Investigator)
+
 SRM University-AP, India
 
 **Spatial analytics for Infrastructure Systems, Environmental Sustainability, and Climate Resilience**
@@ -18,25 +18,45 @@ The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focu
 
 <div class="research-grid">
 
-<a class="research-card" href="https://link.springer.com/article/10.1007/s43621-025-01250-5">Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater</a>
+<a class="research-card" href="https://link.springer.com/article/10.1007/s43621-025-01250-5">
+Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622">Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622">
+Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs: Analysing the Gap Between Theory and Practice
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589">Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589">
+Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants: A Case Study of India
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055">Workplace Energy Conservation Index (WECI)</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055">
+Workplace Energy Conservation Index (WECI): A Tool for Attaining Energy Conservation at Workplace
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0040162523005176">New Technology Adoption in Rural Areas of Emerging Economies</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0040162523005176">
+New Technology Adoption in Rural Areas of Emerging Economies: The Case of Rainwater Harvesting Systems in India
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862">GIS‑MCDM Framework for Earth‑Air Heat Exchanger</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862">
+GIS-MCDM Based Framework to Evaluate Site Suitability and CO₂ Mitigation Potential of Earth-Air-Heat Exchanger
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0160791X23001409">Barriers to Adoption of UAVs for Precision Agriculture</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0160791X23001409">
+Barriers to the Adoption of New Technologies in Rural Areas: The Case of UAVs for Precision Agriculture in India
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2215016123001553">Urban Scan: Assessing Urban Landscapes without Street‑View Data</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2215016123001553">
+Urban Scan: A Novel System to Assess Urban Landscapes in Regions Deprived of Street-View Services
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972">Two‑Stage GIS‑MCDM Algorithm for Wind Farm Siting</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972">
+Two-Stage GIS-MCDM Based Algorithm to Identify Plausible Regions for Wind Farm Deployment
+</a>
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2666202722000921">Framework for Floatovoltaic Deployment in Hydropower Reservoirs</a>
+<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2666202722000921">
+Hybrid Multi-Criteria Framework to Determine the Hierarchy of Hydropower Reservoirs for Floatovoltaic Installation
+</a>
 
 </div>
 
@@ -44,8 +64,8 @@ The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focu
 
 ## Research Areas
 
-- Infrastructure Systems
-- Geospatial Analytics
-- Remote Sensing and GIS
-- Multi‑Criteria Analysis and Decision Support Systems
-- Open‑Source Geospatial Tools
+- Infrastructure Systems  
+- Geospatial Analytics  
+- Remote Sensing and GIS  
+- Multi-Criteria Analysis and Decision Support Systems  
+- Open-Source Geospatial Tools
