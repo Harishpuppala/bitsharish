@@ -16,50 +16,50 @@ The Geospatial Analytics and Decision Engineering (GEOSPADE) Research Group focu
 
 ## Featured Research
 
-<div class="research-grid">
+::::{grid} 2 2 3 3
+:gutter: 2
 
-<a class="research-card" href="https://link.springer.com/article/10.1007/s43621-025-01250-5">
-Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
-</a>
+:::{card} Enhancing Access to Rainwater Harvesting in Regions with Saline Groundwater
+:link: https://link.springer.com/article/10.1007/s43621-025-01250-5
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622">
-Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs: Analysing the Gap Between Theory and Practice
-</a>
+:::{card} Thermographic Inspections of Solar Photovoltaic Plants in India Using UAVs
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0960148124017622
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589">
-Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants: A Case Study of India
-</a>
+:::{card} Framework for Strategic Deployment of Hybrid Offshore Solar and Wind Power Plants
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0959652624034589
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055">
-Workplace Energy Conservation Index (WECI): A Tool for Attaining Energy Conservation at Workplace
-</a>
+:::{card} Workplace Energy Conservation Index (WECI)
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544223029055
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0040162523005176">
-New Technology Adoption in Rural Areas of Emerging Economies: The Case of Rainwater Harvesting Systems in India
-</a>
+:::{card} New Technology Adoption in Rural Areas of Emerging Economies
+:link: https://www.sciencedirect.com/science/article/pii/S0040162523005176
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862">
-GIS-MCDM Based Framework to Evaluate Site Suitability and CO₂ Mitigation Potential of Earth-Air-Heat Exchanger
-</a>
+:::{card} GIS-MCDM Framework for Earth-Air Heat Exchanger
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0960148123009862
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S0160791X23001409">
-Barriers to the Adoption of New Technologies in Rural Areas: The Case of UAVs for Precision Agriculture in India
-</a>
+:::{card} Barriers to Adoption of UAVs for Precision Agriculture
+:link: https://www.sciencedirect.com/science/article/pii/S0160791X23001409
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2215016123001553">
-Urban Scan: A Novel System to Assess Urban Landscapes in Regions Deprived of Street-View Services
-</a>
+:::{card} Urban Scan: Assessing Urban Landscapes without Street-View Data
+:link: https://www.sciencedirect.com/science/article/pii/S2215016123001553
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972">
-Two-Stage GIS-MCDM Based Algorithm to Identify Plausible Regions for Wind Farm Deployment
-</a>
+:::{card} Two-Stage GIS-MCDM Algorithm for Wind Farm Siting
+:link: https://www.sciencedirect.com/science/article/abs/pii/S0360544222004972
+:::
 
-<a class="research-card" href="https://www.sciencedirect.com/science/article/pii/S2666202722000921">
-Hybrid Multi-Criteria Framework to Determine the Hierarchy of Hydropower Reservoirs for Floatovoltaic Installation
-</a>
+:::{card} Framework for Floatovoltaic Deployment in Hydropower Reservoirs
+:link: https://www.sciencedirect.com/science/article/pii/S2666202722000921
+:::
 
-</div>
-
+::::
 ---
 
 ## Research Areas
